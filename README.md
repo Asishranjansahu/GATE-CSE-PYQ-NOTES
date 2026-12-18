@@ -33,6 +33,7 @@ A comprehensive collection of **GATE Computer Science Previous Year Questions (P
 
 ### Additional Resources
 - **GfG PYQ Book.pdf** - Compiled PYQ book from GeeksforGeeks
+- [The GATE Grind](https://thegategrind.online/pyq) - Practice GATE CS papers by year and check solutions for free.
 
 ---
 
